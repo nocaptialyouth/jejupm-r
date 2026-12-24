@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://jejupm-r.vercel.app/sitemap.xml
